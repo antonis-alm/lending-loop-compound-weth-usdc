@@ -1,0 +1,54 @@
+{
+  "chain": "arbitrum",
+  "lending_protocol": "compound_v3",
+  "market_id": "usdc",
+  "collateral_token": "WETH",
+  "borrow_token": "USDC",
+
+  "utilization_lower_bound": "0.60",
+  "utilization_target": "0.65",
+  "utilization_upper_bound": "0.70",
+
+  "hf_target_min": "1.50",
+  "hf_priority_repay_below": "1.40",
+  "hf_emergency_trigger_below": "1.30",
+  "hf_emergency_exit_above": "1.40",
+
+  "initial_supply_pct_of_available": "1.00",
+  "initial_borrow_to_target_utilization": "0.65",
+
+  "borrow_when_below_utilization": "0.60",
+  "borrow_to_target_utilization": "0.65",
+  "max_post_action_utilization": "0.65",
+
+  "repay_when_above_utilization": "0.70",
+  "repay_to_target_utilization": "0.65",
+  "max_over_repay_below_target": "0.00",
+
+  "min_borrow_amount_token": "0.10",
+  "min_repay_amount_token": "0.10",
+  "min_supply_amount_token": "0.001",
+
+  "force_action": "",
+
+  "token_funding": [
+    {
+      "symbol": "WETH",
+      "address": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+      "amount": "3",
+      "amount_type": "usd"
+    },
+    {
+      "symbol": "USDC",
+      "address": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+      "amount": "3",
+      "amount_type": "usd"
+    }
+  ],
+
+  "anvil_funding": {
+    "ETH": 10,
+    "WETH": 3,
+    "USDC": 25000
+  }
+}

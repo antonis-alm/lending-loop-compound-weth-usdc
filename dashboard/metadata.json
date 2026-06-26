@@ -1,0 +1,5 @@
+{
+  "display_name": "Compound V3 WETH/USDC Utilization Band",
+  "description": "Template-based lending dashboard for the Compound V3 WETH collateral / USDC borrow utilization-band controller on Arbitrum.",
+  "icon": "🏦"
+}
